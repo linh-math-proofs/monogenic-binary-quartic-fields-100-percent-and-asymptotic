@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "Binary and Monogenic Quartic Fields Ordered by Discriminant: Density Zero, the X^(5/6) and X^(3/4) Laws, and Integral Points on Elliptic Curves"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "Alpöge, Bhargava and Shnidman conjecture that 100% of quartic fields ordered by discriminant are not binary, and in particular not monogenic. We prove this for each real signature r with explicit asymptotics: binary quartic fields with |Disc L| ≤ X number c_bin,4^(r) X^(5/6) + O_ε(X^(14/17+ε)), and monogenic quartic fields number c_mon,4^(r) X^(3/4) + O(X^(3/4−δ_r)) with c_mon,4^(0) = c_mon,4^(4) = Γ(1/4)^4/(12π^3), c_mon,4^(2) = 2√2 c_mon,4^(0), and every δ_0 < 1/28, δ_2 = δ_4 < 1/140; this confirms the exponent conjectured by Bhargava, Shankar and Wang. Every monogenizer becomes an integral point on the curve Y_E^2 = X_E^3 − 432 I X_E − 1728 J, so a uniform integral-point bound makes all (I, J)-fibres bounded. The same model shows that at most O(X^(3/4)) curves y^2 = x^3 + Ax + B with |A| ≤ X^(1/3), |B| ≤ X^(1/2) have an integral point, which is sharp."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/monogenic-binary-quartic-fields-100-percent-and-asymptotic"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25541027"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25541027"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "monogenic fields"
+  - "binary fields"
+  - "quartic fields"
+  - "binary quartic forms"
+  - "arithmetic statistics"
+  - "integral points on elliptic curves"
+references:
+  - type: article
+    title: "A positive proportion of quartic fields are not monogenic yet have no local obstruction to being so"
+    authors:
+      - given-names: "Levent"
+        family-names: "Alpöge"
+      - given-names: "Manjul"
+        family-names: "Bhargava"
+      - given-names: "Ari"
+        family-names: "Shnidman"
+    year: 2021
+    identifiers:
+      - type: other
+        value: "arXiv:2107.05514"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/2107.05514"
