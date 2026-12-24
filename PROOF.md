@@ -1,4 +1,4 @@
-# Binary and Monogenic Quartic Fields Ordered by Discriminant: Density Zero, the X^(5/6) and X^(3/4) Laws, and Integral Points on Elliptic Curves
+# Binary and Monogenic Quartic Fields Ordered by Discriminant: Density Zero and the Power-Saving X^(5/6) and X^(3/4) Laws
 
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
 - **Repository:** <https://github.com/linh-math-proofs/monogenic-binary-quartic-fields-100-percent-and-asymptotic>
@@ -9,7 +9,7 @@
 ---
 ## Abstract
 
-Alp\"oge, Bhargava and Shnidman conjecture that $100\%$ of quartic fields ordered by discriminant are not binary, and in particular not monogenic. Assuming four results from the 2026 release of Alp\"oge, Anonymous and Claude---rational $abc$, discriminant multiplicity, a uniform bound on integral points of Weierstrass curves, and the difference-height inequality underlying the sharp Mordell bounds---together with the unconditional cusp count of Chan and Koymans, we prove this for each real signature $r$ with explicit asymptotics: binary quartic fields with $\abs{\Disc L} \le X$ number $c_{\bin,4}^{(r)}X^{5/6} + O_\varepsilon(X^{14/17+\varepsilon})$, and monogenic quartic fields number $c_{\mon,4}^{(r)}X^{3/4} + O(X^{3/4-\delta_r})$ with $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} = \Gamma(1/4)^4/(12\pi^3)$, $c_{\mon,4}^{(2)} = 2\sqrt{2}\,c_{\mon,4}^{(0)}$, and every $\delta_0 < 1/28$, $\delta_2 = \delta_4 < 1/140$; this confirms the exponent conjectured by Bhargava, Shankar and Wang. Every monogenizer becomes an integral point on the curve $Y_E^2 = X_E^3 - 432IX_E - 1728J$, so a uniform integral-point bound makes all $(I,J)$-fibres bounded. The same model shows (assuming the difference-height inequality) that at most $O(X^{3/4})$ curves $y^2 = x^3 + Ax + B$ with $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$ have an integral point, which is sharp; only the lower bound $\gg X^{3/4}$ is unconditional.
+Alp\"oge, Bhargava and Shnidman conjecture that $100\%$ of quartic fields ordered by discriminant are not binary, hence not monogenic. Assuming four results from the 2026 release of Alp\"oge, Anonymous and Claude (rational $abc$, discriminant multiplicity, uniform integral-point bounds on Weierstrass curves, and a difference-height inequality) and the cusp count of Chan and Koymans, we prove this for each real signature $r$ with power-saving asymptotics: binary quartic fields with $\abs{\Disc L} \le X$ number $c_{\bin,4}^{(r)}X^{5/6} + O_\varepsilon(X^{14/17+\varepsilon})$, and monogenic ones number $c_{\mon,4}^{(r)}X^{3/4} + O(X^{3/4-\delta_r})$ with $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} = \Gamma(1/4)^4/(12\pi^3)$, $c_{\mon,4}^{(2)} = 2\sqrt{2}\,c_{\mon,4}^{(0)}$, every $\delta_0 < 1/28$ and every $\delta_2 = \delta_4 < 1/140$. This confirms the exponent $3/4$ conjectured by Bhargava, Shankar and Wang. Each monogenizer becomes an integral point on $Y_E^2 = X_E^3 - 432IX_E - 1728J$, so a uniform integral-point bound makes every $(I,J)$-fibre bounded.
 
 ## Introduction
 
@@ -28,7 +28,7 @@ Assume (I:abc), (I:CK) and (I:mult). Put $c_{\bin,4}^{(4)} := \frac{3V_+}{4\zeta
 \begin{equation}
   N_{\bin,4}^{(r)}(X) = c_{\bin,4}^{(r)}\,X^{5/6} + O_\varepsilon\bigl(X^{14/17+\varepsilon}\bigr) \qquad (\tfrac{14}{17} = \tfrac56 - \tfrac{1}{102}).
 \end{equation}
-Consequently $N_{\bin,4}^{(r)}(X)/N_4^{(r)}(X) \asymp X^{-1/6}$, so $0\%$ of quartic fields of each signature are binary or monogenic. The same holds within the quartic fields having no local obstruction to being binary \textup{(}respectively monogenic\textup{)}, with ratios $O(X^{-1/6})$ \textup{(}respectively $O(X^{-1/4})$\textup{)}.
+Consequently $N_{\bin,4}^{(r)}(X)/N_4^{(r)}(X) \asymp X^{-1/6}$, so $0\%$ of quartic fields of each signature are binary or monogenic. The same holds within the quartic fields having no local obstruction to being binary, with ratio $O(X^{-1/6})$; under the hypotheses of Theorem~(thm:B), monogenic quartic fields are a proportion $O(X^{-1/4})$ of those having no local obstruction to being monogenic.
 \end{mainthm}
 
 \begin{mainthm}
@@ -47,31 +47,23 @@ Assume (I:Sint). Monogenic quartic fields with $\abs{\Disc L} \le X$ and $\abs{\
 
 Theorem~(thm:B) gives a power-saving count, by discriminant, of monogenic quartic fields with closed-form constants; note $5/7 = 3/4 - 1/28$. Since $N_{4,S_4}^{(r)}(X) \sim c_{S_4}^{(r)}X$ \cite{Bha05}, monogenic quartic fields are a proportion $\sim (c_{\mon,4}^{(r)}/c_{S_4}^{(r)})X^{-1/4}$ of $S_4$-quartic fields. The ratio $c_{\mon,4}^{(2)}/c_{\mon,4}^{(0)} = 2\sqrt{2}$ is the ratio of the two integrals of $K(\sqrt m)$ in Theorem~(thm:volumes).
 
-The proof of Theorem~(thm:B) produces, for every monic quartic, an integral point on an integral short Weierstrass curve. Read backwards, an integral point on $y^2 = x^3 + Ax + B$ produces a monic quartic, and the cusp estimates for Theorem~(thm:B) apply. This settles, with an optimal rate (conditionally on (I:line) for the upper bound), the expectation recorded by Silverman in 1986 \cite[p.~269]{Sil86} and recalled by Alp\"oge \cite{Alp14} that $100\%$ of elliptic curves have no integral point.
-
-\begin{mainthm}
-Assume (I:line). For $X \ge 2$, the number of $(A,B) \in \Z^2$ with $4A^3 + 27B^2 \ne 0$, $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$, such that $y^2 = x^3 + Ax + B$ has a solution $(x,y) \in \Z^2$, is $\asymp X^{3/4}$ \textup{(}only the lower bound $\gg X^{3/4}$ is unconditional\textup{)}. Since there are $4X^{5/6} + O(X^{1/2})$ such curves, the proportion with an integral point is $O(X^{-1/12})$.
-\end{mainthm}
-
 ### Relation to earlier and contemporaneous work
 
-This note builds directly on our companion paper on monogenic cubic fields \cite{Le26} (Hexagon 2612.06259, Zenodo doi:10.5281/zenodo.25540910). Specifically, the Hall-type inequality Theorem~(thm:hall), the cusp and total invariant counts Corollary~(cor:cusp), the cubic generator-multiplicity bound Theorem~(thm:cubicmult), and the cubic resolvent slicing bound Lemma~(lem:slicing) (together with their proofs) are reused or adapted from \cite{Le26}.
+This note builds directly on our companion paper on monogenic cubic fields \cite{Le26} (Hexagon 2612.06259, Zenodo doi:10.5281/zenodo.25540910). Specifically, the Hall-type inequality Theorem~(thm:hall), the cusp and total invariant counts Corollary~(cor:cusp), the cubic generator-multiplicity bound Theorem~(thm:cubicmult), and the cubic resolvent slicing bound Lemma~(lem:slicing) (together with their proofs) are reused or adapted from \cite{Le26}. Our earlier paper \cite{LeThue} on Thue equations uses the Chan--Koymans count in the same role, for the cusp of binary cubic forms, and the sibling note \cite{LeTwoTors} adapts the cusp and slicing bounds of \cite{Le26} to the mean $2$-torsion of class groups of monogenic cubic fields; no result of either is used below.
 
-While this note was being prepared, Swaminathan \cite{Swa26} posted a general treatment of binary $n$-ic forms ordered by invariants and by discriminant. His Corollary~1.6 counts binary fields of degree $n \ge 4$ as $cX^{1/2+1/(n-1)} + O(X^{1/2+1/(n-1)-\delta})$ for some $\delta > 0$, and his Theorem~1.8 counts monogenic fields of degree $n \ge 3$ as $cX^{1/2+1/n} + O(X^{1/2+1/n-\delta})$; for $n = 4$ these are the exponents $5/6$ and $3/4$ of Theorems~(thm:A) and~(thm:B). His tail estimate rests on a counting version of a truncated height inequality on configurations of roots, and the monogenic count uses binary forms of degree $5$. Our argument is independent and specific to degree $4$: it uses no counting version of a truncated height inequality and no forms of degree $5$, working instead with the Weierstrass model (eq:weier) of Section~(sec:weier) together with the 2026 inputs (I:abc)--(I:line). It gives explicit savings ($1/102$, $1/28$, $1/140$) and closed-form constants. Theorem~(thm:D) on elliptic curves is not in \cite{Swa26}.
+Read backwards, the $2$-descent quartic of an integral point on $y^2 = x^3 + Ax + B$ is a monic quartic with $(I,J) = (-48A, -1728B)$, so the reduction of Proposition~(prop:reduce) and the dyadic counts of Section~(sec:cusp) apply to it. This is carried out in our companion paper \cite{LeEll} (Hexagon 2612.06832), which adapts Proposition~(prop:reduce) and obtains a three-term asymptotic for the number of curves $y^2 = x^3 + Ax + B$ with $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$ having an integral point; we do not repeat that application here.
+
+While this note was being prepared, Swaminathan \cite{Swa26} posted a general treatment of binary $n$-ic forms ordered by invariants and by discriminant. His Corollary~1.6 counts binary fields of degree $n \ge 4$ as $cX^{1/2+1/(n-1)} + O(X^{1/2+1/(n-1)-\delta})$ for some $\delta > 0$, and his Theorem~1.8 counts monogenic fields of degree $n \ge 3$ as $cX^{1/2+1/n} + O(X^{1/2+1/n-\delta})$; for $n = 4$ these are the exponents $5/6$ and $3/4$ of Theorems~(thm:A) and~(thm:B). His tail estimate rests on a counting version of a truncated height inequality on configurations of roots, and the monogenic count uses binary forms of degree $5$. Our argument is independent and specific to degree $4$: it uses no counting version of a truncated height inequality and no forms of degree $5$, working instead with the Weierstrass model (eq:weier) of Section~(sec:weier) together with the 2026 inputs (I:abc)--(I:line). It gives explicit savings ($1/102$, $1/28$, $1/140$) and closed-form constants.
 
 ### Architecture
 
-For Theorem~(thm:A), binary quartic forms $F$ have invariants $(I,J)$ with $4I^3 - J^2 = 27\Disc(F)$, so binary quartic fields live on integer points of a region of area $\asymp X^{5/6}$; maximal orbits with $\abs{I} \le X^{6/17}$ are counted by geometry of numbers \cite{BS15}, sieving small moduli $q \le Q$ directly on binary quartic forms, while the large-modulus tail $q > Q$ is transferred to the Ferrari cubic resolvent and closed by the fibre bounds (I:BEG); the cusp $I > X^{6/17}$ is bounded by a rational $abc$ inequality and the Chan--Koymans count.
+For Theorem~(thm:A), binary quartic forms $F$ have invariants $(I,J)$ with $4I^3 - J^2 = 27\Disc(F)$, so binary quartic fields live on integer points of a region of area $\asymp X^{5/6}$; maximal orbits with $\abs{I} \le X^{6/17}$ are counted by geometry of numbers \cite{BS15}, sieving small moduli $q \le Q$ directly on binary quartic forms, while the large-modulus tail $q > Q$ is transferred through $F \mapsto \tilde g_F$, a cubic that remembers only $(I,J)$, counted by the marked-cubic slicing Lemma~(lem:slicing), with (I:BEG) bounding the fibres of this map and the classes of large index. The range $I > X^{6/17}$ is bounded by slicing in $J$, which costs $XZ^{-1/2}$ at a cutoff $Z$ and, balanced against the geometry-of-numbers error, fixes $Z = X^{6/17}$, together with, for $I \ge \frac14X^{2/3}$, a rational $abc$ inequality and the Chan--Koymans count.
 
 For Theorem~(thm:B), translating a monic quartic $f$ gives a point $(X_E, Y_E)$ on $Y_E^2 = X_E^3 - 432IX_E - 1728J$, and the uniform bound (I:Sint) on integral points makes every $(I,J)$-fibre bounded. Bounded fibres alone only close $I > X^{1/2+2\eta}$ for a small fixed $\eta > 0$, because shells $I \asymp M$ with $M \le X^{1/2}$ contain $\Theta(XM^{-1/2}) \gg X^{3/4}$ pairs $(I,J)$.
 
 We therefore split the normalized polynomials into four regions (Figure~(fig:regions)), with cutoffs $Z_1 \approx X^{1/3+\alpha} < Z_2 \approx X^{1/2+2\eta}$ and $U_1 \approx X^{1/6+\beta}$ fixed in Sections~(sec:r0)--(sec:cusp): the main body $\abs I \le Z_1$, $\abs{X_E} \le U_1$; the non-cuspidal tail $Z_1 < I \le Z_2$, $\abs{X_E} \le 36\sqrt I$; the high range $I > Z_2$; and the $b_2$-cusp.
 
-On the main body, a three-stage lattice count in $(b_4, b_3, b_2)$ (Theorem~(thm:fubini)) reduces the sieved count to a volume, which is evaluated in the coordinates $(X_E, I, J)$ by Clausen's identity (Theorem~(thm:volumes)); a lattice bound in $\OL/\Z$ controls the large-prime sieve tail, and Hadamard rigidity confines multiple monogenizers to $\abs{Y_E} \in \{27, 216\}$.
-
-The $b_2$-cusp, where $I, J$ stay small but $X_E \to \infty$, is the real difficulty for $r \in \{2,4\}$: for example $t^4 - 22t^2 + 53t - 35$ has $(I, X_E, \Disc) = (64, 528, 9301)$ and $r = 4$, and $t^4 - 24t^2 + 61t - 43$ has $(60, 576, -49675)$ and $r = 2$, both with $X_E > 36\sqrt I$. We close it by a direct count, a second-difference estimate along the discriminant-zero curve, Bhargava--Shankar reduction with a skewed Minkowski shear using the difference-height inequality (I:line), and a level-set count in the last coefficient (Regimes A1 and A2). For $r = 0$ the cusp is empty, which is why the saving is larger.
-
-\begin{figure}[tb]
+\begin{figure}[htb]
 \centering
 \begin{tikzpicture}[xscale=1.6,yscale=1.0]
   \fill[gray!15] (0,3.2) rectangle (4.2,4.0);
@@ -94,13 +86,17 @@ The $b_2$-cusp, where $I, J$ stay small but $X_E \to \infty$, is the real diffic
   \draw (0.05,3.2) -- (-0.05,3.2) node[left] {\small $Z_2$};
   \draw[dashed,gray] (0,1.2) -- (1.1,1.2);
 \end{tikzpicture}
-\caption{The four regions of $\M_1$ used for Theorem~(thm:B), with \mbox{$U_0 = 36\sqrt{Z_1} < U_1$}. For $r = 0$ one has $\abs{X_E} < 24\sqrt{I}$, so the $b_2$-cusp is empty.}
+\caption{The four regions of $\M_1$ used for Theorem~(thm:B), where $U_0 := 36\sqrt{Z_1}$ and $U_0 < U_1$. For $r = 0$ one has $\abs{X_E} < 24\sqrt{I}$, so the $b_2$-cusp is empty.}
 
 \end{figure}
 
+On the main body, a three-stage lattice count in $(b_4, b_3, b_2)$ (Theorem~(thm:fubini)) reduces the sieved count to a volume, which is evaluated in the coordinates $(X_E, I, J)$ by Clausen's identity (Theorem~(thm:volumes)); a lattice bound in $\OL/\Z$ controls the large-prime sieve tail, and Hadamard rigidity confines multiple monogenizers to $\abs{Y_E} \in \{27, 216\}$.
+
+The $b_2$-cusp, where $I, J$ stay small but $X_E \to \infty$, is the real difficulty for $r \in \{2,4\}$: for example $t^4 - 22t^2 + 53t - 35$ has $(I, X_E, \Disc) = (64, 528, 9301)$ and $r = 4$, and $t^4 - 24t^2 + 61t - 43$ has $(60, 576, -49675)$ and $r = 2$, both with $X_E > 36\sqrt I$. We close it by a direct count, a second-difference estimate along the discriminant-zero curve, Bhargava--Shankar reduction with a skewed Minkowski shear using the difference-height inequality (I:line), and a level-set count in the last coefficient (Regimes A1 and A2). For $r = 0$ the cusp is empty, which is why the saving is larger.
+
 ## Imported results
 
-We write $\tower(0,x) := x$, $\tower(h+1,x) := 2^{\tower(h,x)}$, and $\ack$ for the Ackermann function. Items (I:abc) and (I:mult)--(I:line) are from the 2026 release of Alp\"oge, Anonymous and Claude \cite{Alp26} (in particular, (I:line) belongs to the effective Mordell-type / sharp height-bound theorems announced and formally proved there, with Ackermann-size constants), and (I:CK) is the unconditional theorem of Chan and Koymans \cite{CK26}; we treat all five as established, and state explicitly in Theorems~(thm:A)--(thm:D) which of them each statement assumes.
+We write $\tower(0,x) := x$, $\tower(h+1,x) := 2^{\tower(h,x)}$, and $\ack$ for the Ackermann function. Items (I:abc) and (I:mult)--(I:line) are from the 2026 release of Alp\"oge, Anonymous and Claude \cite{Alp26} (in particular, (I:line) belongs to the effective Mordell-type / sharp height-bound theorems announced and formally proved there, with Ackermann-size constants), and (I:CK) is the unconditional theorem of Chan and Koymans \cite{CK26}; we treat all five as established, and state explicitly in Theorems~(thm:A)--(thm:C) which of them each statement assumes.
 
 -  *Rational abc.* For $n \in \mathbb{N}$ and coprime $a,b \ge 1$ with $a + b = c$, we have \mbox{$c \le \tower(3, 12n+90)\,\rad(abc)^{1+1/(n+1)}$}.
 
@@ -125,9 +121,7 @@ We also use the following classical results.
 
 -  *Reduction theory* \cite[\S\S2.1--2.3]{BS15}. This provides fundamental sets $L^{(i)}$ for $\GL_2(\R)\backslash V_\R^{(i)}$ with $\sum\abs{c_j(f_0)} < 1.95$ for $f_0 \in L^{(i)}$ and real stabilizers of order $2n_i$, where $n_0 = n_{2\pm} = 4$ and $n_1 = 2$. It also provides the Gauss domain $\mathcal{F} = N'(t)A'K\Lambda$ with $t \ge 3^{1/4}/\sqrt{2}$, the bound $O_\varepsilon(H^{2/3+\varepsilon})$ for reducible forms with $a \ne 0$, orbit averaging, Davenport's lemma, and $\Vol(\PGL_2(\Z)\backslash\PGL_2(\R)) = 2\zeta(2)$.
 
--  *Locally unobstructed fields* \cite[Theorems~1--2]{ABS}. Quartic fields of signature $r$ with no local obstruction to being monogenic number $\gg X$.
-
--  *Elliptic curves* \cite[\S\S VIII.7, IX.3]{Sil86}. The Nagell--Lutz theorem: a torsion point $(x,y) \ne O$ on $y^2 = x^3 + Ax + B$ with $A, B \in \Z$ has $x, y \in \Z$ and $y = 0$ or $y^2 \mid 4A^3 + 27B^2$. Siegel's theorem: such a curve has finitely many integral points.
+-  *Locally unobstructed fields* \cite[Theorems~1--2]{ABS}. Quartic fields of signature $r$ with no local obstruction to being monogenic number $\gg X$. A local monogenizer $f$ gives the local binary form $y^4f(x/y)$, so a field with no local obstruction to being monogenic has none to being binary, and the latter fields also number $\gg X$.
 
 -  *Fibres of the discriminant* \cite[Corollary~1.2]{BEG04}. For a quartic field $K$ and $c \ge 1$, irreducible quartic forms $F$ with $\Q(\theta_F) = K$ and $\Disc F = c^2\Disc K$ lie in at most $\beta(c) := 2^{1536(1+\omega(c))}\tau_6(c^2)\sum_{d^6 \mid c} d$ classes.
 
@@ -242,15 +236,17 @@ For the count, $\abs{E_0} = p^5$, $\abs{E_P \setminus E_0} = p^7 - p^4$, two dis
 
 The product of the local densities is $(\zeta(2)\zeta(3))^{-1}$, and its factor $\zeta(2)^{-1}$ cancels against $\Vol(\PGL_2(\Z)\backslash\PGL_2(\R)) = 2\zeta(2)$; this is why $\zeta(3)$ alone appears in $c_{\bin,4}^{(r)}$.
 
-The geometry-of-numbers error $O(2^{\omega(q)}H_1^{3/4})$ per modulus does not shrink with $q$, so summing it past $Q$ is too costly. Large moduli are instead controlled through the cubic resolvent: its reduced translate $\tilde g_F$ depends only on $(I,J)$ (Lemma~(lem:bridge)), so divisibility by $q$ becomes a two-dimensional condition, where Lemma~(lem:slicing) saves $q^{-2}$ with error terms only linear in the length of the $H$-range, in $q$ and in $\Phi/q$. Say $r \in \Z$ is a *$p$-root* of a monic cubic $g$ if $p \mid g'(r)$ and $p^2 \mid g(r)$, and let $d_{\mathrm{cub}}(g)$ be the product of primes $p$ for which $g$ has a $p$-root.
+The geometry-of-numbers error per modulus, of size $H^{3/4}$ at invariant height $H$, does not shrink with $q$, so summing it over all moduli is too costly. Large moduli are instead controlled through the cubic resolvent: its reduced translate $\tilde g_F$ depends only on $(I,J)$ (Lemma~(lem:bridge)), so divisibility by $q$ becomes a two-dimensional condition, where Lemma~(lem:slicing) saves $q^{-2}$ with error terms only linear in the length of the $H$-range, in $q$, and in the maximal $G$-fibre length divided by $q$. Say $r \in \Z$ is a *$p$-root* of a monic cubic $g$ if $p \mid g'(r)$ and $p^2 \mid g(r)$, and let $d_{\mathrm{cub}}(g)$ be the product of primes $p$ for which $g$ has a $p$-root.
 
 **Lemma.** 
-If $F \bmod p^2 \in \cB_p^{\bin}$, then $g_F$ has a $p$-root. Moreover $g_{\gamma F}(t) = g_F(t + k)$ with $k \in \Z$ for $\gamma \in \GL_2(\Z)$, so the translate $\tilde g_F$ of $g_F$ with $t^2$-coefficient in $\{0,1,2\}$ depends only on $(I(F),J(F))$, and $d_{\bin}(F) \mid d_{\mathrm{cub}}(\tilde g_F)$.
+Let $F$ be irreducible. If $F \bmod p^2 \in \cB_p^{\bin}$, then $g_F$ has a $p$-root. Moreover $g_{\gamma F}(t) = g_F(t + k)$ with $k \in \Z$ for $\gamma \in \GL_2(\Z)$, so the translate $\tilde g_F$ of $g_F$ with $t^2$-coefficient in $\{0,1,2\}$ depends only on $(I(F),J(F))$, and $d_{\bin}(F) \mid d_{\mathrm{cub}}(\tilde g_F)$.
 
 **Proof.** 
 The translation statement follows from (eq:syzygy) and $J \equiv c \pmod 3$. Having a $p$-root is translation-invariant, so we may move $F$ by $\SL_2(\Z)$. On $E_0$ and on $E_{[1:0]}$ ($p^2 \mid a$, $p \mid b$) one checks that $r = 0$ is a $p$-root.
 
-On $E_U$, let $u(t) = t^2 + u_1t + u_0$ be a monic lift of $\bar U(t,1)$, with constant term $u_0$. Reducing $F(t,1)$ modulo $p^2$ leaves $F_0(t) = u(t)(au(t) + p(\ell_1t + \ell_0))$, whose resolvent has the integer root $2au_0 + p\ell_0$ (pairing the roots of $u$ with those of the second factor). It therefore factors as $(t - 2au_0 - p\ell_0)q(t)$ with $p \mid q(2au_0)$, and then $g_{F_0}(2au_0) \in p^2\Z$ and $g_{F_0}'(2au_0) \in p\Z$.
+On $E_U$, let $u(t) = t^2 + u_1t + u_0$ be a monic lift of $\bar U(t,1)$, which exists because $\bar U$ is irreducible, and note $a \ne 0$ because $F$ is irreducible. Since $F \in (p^2, pU, U^2)$, matching $t^4$-coefficients gives $F(t,1) = au(t)^2 + pu(t)(\ell_1t + \ell_0) + p^2s(t)$ with $\deg s \le 3$. Dropping $p^2s(t)$ changes no coefficient of $F$ modulo $p^2$, so it leaves $g_F \bmod p^2$ unchanged, and we may work with $F_0(t) := u(t)(au(t) + p(\ell_1t + \ell_0))$.
+
+Pairing the two roots of $u$ (product $u_0$) with the two roots of the second factor (product $u_0 + p\ell_0/a$) gives the resolvent root $2au_0 + p\ell_0$, so $g_{F_0}(t) = (t - 2au_0 - p\ell_0)q(t)$ is an identity in $\Z[a,u_1,u_0,\ell_1,\ell_0,p][t]$. At $p = 0$ the roots of the second factor coincide with those of $u$, so a second resolvent root equals $2au_0$; hence $q(2au_0)$ vanishes at $p = 0$, that is, $p \mid q(2au_0)$. Therefore $g_{F_0}(2au_0) = -p\ell_0\,q(2au_0) \in p^2\Z$ and $g_{F_0}'(2au_0) = q(2au_0) - p\ell_0\,q'(2au_0) \in p\Z$, so $2au_0$ is a $p$-root.
 
 **Lemma.** 
 \textup{(}\cite{Le26}\textup{)} Let $\sigma = \pm1$ and $\varphi(H) := \frac{1}{27}\meas\{G : 0 < \sigma(4H^3 - G^2) \le 27X\}$, with maximum $\Phi := \sup\varphi = \frac{2}{3\sqrt3}X^{1/2}$. For squarefree $q$ and an interval $\mathcal{J}$, the number of monic cubics $g$ with $t^2$-coefficient in $\{0,1,2\}$, $H(g) \in \mathcal{J}$, $0 < \sigma\Disc g \le X$ and $q \mid d_{\mathrm{cub}}(g)$ is at most
@@ -290,14 +286,19 @@ Rescaling one translate by $q^{-2}$ divides each of the five box side lengths by
 \]
 which is the main term with error $O_\varepsilon(X^{14/17+\varepsilon})$.
 
-*Sieve tail.* Irreducible classes on $\Omega_1$ with $d_{\bin}(F) = \rad c(F) > Q$ either have $c(F) > P_0$, or $d^6 \mid c(F)$ with $d > D_*$, both $O_\varepsilon(X^{14/17+\varepsilon})$ by Lemma~(lem:BEG), or have $q := d_{\bin}(F) \in (Q, P_0]$. In the last case Lemma~(lem:bridge) sends $F$ to a cubic $\tilde g_F$ with $q \mid d_{\mathrm{cub}}(\tilde g_F)$ and $\Disc\tilde g_F = \Disc F$, each cubic arising from $\ll_\varepsilon X^{\varepsilon/2}D_*$ classes. The number $\mathcal{T}_c$ of these classes is then bounded, by Lemma~(lem:slicing) with $\mathcal{J} = [-Z_0, Z_0]$, as
+*From the sieve to maximal classes.* For irreducible $F$ on $\Omega_1$, Theorem~(thm:localbin) gives $\mathbf{1}_{R_F\ \mathrm{maximal}} = \mathbf{1}_{d_{\bin}(F) = 1} = \sum_{q \mid d_{\bin}(F)}\mu(q)$. Truncating this sum at $q \le Q$ changes it only when $d_{\bin}(F) > Q$, and then by at most $\tau(d_{\bin}(F)) \ll_\varepsilon X^\varepsilon$, because $d_{\bin}(F)^2 \mid \Disc F$. The stabilizer weights in $N(\cdot;\Omega_1)$ are at most $1$, and equal $1$ except on the classes of the $O_\varepsilon(X^{1/2+\varepsilon})$ fields with nontrivial automorphisms (Proposition~(prop:orbits) and (eq:D4)). Writing $\mathcal{T}$ for the number of irreducible classes on $\Omega_1$ with $d_{\bin}(F) > Q$, the number of maximal classes on $\Omega_1$ is therefore
+\[
+  \sum_{q \le Q}\mu(q)N(\cB_q^{\bin};\Omega_1) + O_\varepsilon\bigl(X^\varepsilon\,\mathcal{T} + X^{1/2+\varepsilon}\bigr).
+\]
+
+*Sieve tail.* We bound $\mathcal{T}$. Irreducible classes on $\Omega_1$ with $d_{\bin}(F) = \rad c(F) > Q$ either have $c(F) > P_0$, or $d^6 \mid c(F)$ with $d > D_*$, both $O_\varepsilon(X^{14/17+\varepsilon})$ by Lemma~(lem:BEG), or have $q := d_{\bin}(F) \in (Q, P_0]$. In the last case Lemma~(lem:bridge) sends $F$ to a cubic $\tilde g_F$ with $q \mid d_{\mathrm{cub}}(\tilde g_F)$ and $\Disc\tilde g_F = \Disc F$, each cubic arising from $\ll_\varepsilon X^{\varepsilon/2}D_*$ classes. The number $\mathcal{T}_c$ of these classes is then bounded, by Lemma~(lem:slicing) with $\mathcal{J} = [-Z_0, Z_0]$, as
 \[
 \begin{aligned}
   \mathcal{T}_c &\ll_\varepsilon X^{\varepsilon/2} D_*\sum_{Q < q \le P_0}\Bigl(\frac{X^{5/6}}{q^2} + Z_0 + q + \frac{X^{1/2}}{q}\Bigr)\\
   &\ll X^{\varepsilon/2}\bigl(X^{1/51 + 5/6 - 1/34} + X^{28/51} + X^{19/51} + X^{53/102}\log X\bigr) = O_\varepsilon(X^{14/17+\varepsilon}).
 \end{aligned}
 \]
-Summing over $i$ (both $2\pm$ for $r = 0$) and halving via (eq:orbit-field) gives (eq:thmA). The density statements follow from (I:Bha), (I:ABS) and Theorem~(thm:B).
+Summing over $i$ (both $2\pm$ for $r = 0$) and halving via (eq:orbit-field) gives (eq:thmA). The binary density statements follow from (I:Bha) and (I:ABS); the monogenic one also uses $N_{\mon,4}^{(r)}(X) = O(X^{3/4})$ from Theorem~(thm:B).
 
 ## Monic quartics and the Weierstrass model
 
@@ -356,7 +357,7 @@ Pointwise, the linear part gives at most the number of roots of $f' \bmod p$, wh
 ### Signatures and volumes
 
 **Theorem.** 
-Let $f$ be real monic of degree $4$ with $\Disc f \ne 0$. When $\Disc f > 0$ let $e_1 < -12\sqrt I < e_2 < 12\sqrt I < e_3$ be the roots of $g_E$. Then $r = 0$ if and only if $\Disc f > 0$ and $X_E \in [e_1,e_2]$ \textup{(}forcing $\abs{X_E} < 24\sqrt I$\textup{)}; $r = 4$ if and only if $\Disc f > 0$ and $X_E \ge e_3$; and $r = 2$ if and only if $\Disc f < 0$. For fixed $b_1$ the Jacobian of $(b_2,b_3,b_4) \mapsto (X_E, I, J)$ is $72\abs{Y_E}$, and
+Let $f$ be real monic of degree $4$ with $\Disc f \ne 0$. When $\Disc f > 0$ the roots of $g_E$ satisfy $-24\sqrt I < e_1 < -12\sqrt I < e_2 < 12\sqrt I < e_3 < 24\sqrt I$. Then $r = 0$ if and only if $\Disc f > 0$ and $X_E \in [e_1,e_2]$ \textup{(}forcing $\abs{X_E} < 24\sqrt I$\textup{)}; $r = 4$ if and only if $\Disc f > 0$ and $X_E \ge e_3$; and $r = 2$ if and only if $\Disc f < 0$. For fixed $b_1$ the Jacobian of $(b_2,b_3,b_4) \mapsto (X_E, I, J)$ is $72\abs{Y_E}$, and
 \[
   V_4^{(r)} := \iiint_{0 < \abs{\Disc} \le 1,\ \mathrm{sig} = r}\frac{dI\,dJ\,dX_E}{72\sqrt{g_E(X_E)}}, \qquad V_4^{(0)} = V_4^{(4)} = \frac{\Gamma(1/4)^4}{288\pi}, \qquad V_4^{(2)} = 2\sqrt2\,V_4^{(0)},
 \]
@@ -367,7 +368,7 @@ With depressed roots $z_j$, the cubic $R(u) := \prod_{j=2}^4(u - (z_1 + z_j)^2)$
 \[
   36^3R\Bigl(\frac{X_E - w}{36}\Bigr) = -g_E(w),
 \]
-so the roots of $g_E$ are $X_E - 36(z_1 + z_j)^2$, and the sign pattern of the $(z_1 + z_j)^2$ in each signature locates $X_E$. The Jacobian factors as $12 \cdot 24 \cdot 216 \cdot 2\abs{Y_E}/1728$.
+so the roots of $g_E$ are $X_E - 36(z_1 + z_j)^2$. When $\Disc f > 0$ we have $I > 0$ and $\abs J < 2I^{3/2}$; then $g_E'(\pm12\sqrt I) = 0$, $g_E(\pm12\sqrt I) = \mp1728(2I^{3/2} \pm J)$ and $g_E(\pm24\sqrt I) = \pm1728(2I^{3/2} \mp J)$, whose signs give the root localization. For $r = 4$ all $(z_1 + z_j)^2 \ge 0$, so $X_E \ge e_3$. For $r = 0$, with depressed roots $\alpha \pm i\beta$ and $-\alpha \pm i\gamma$, the three values are $-(\beta+\gamma)^2 < -(\beta-\gamma)^2 \le 0 \le 4\alpha^2$, so $X_E \in [e_1, e_2] \subset (-24\sqrt I, 12\sqrt I)$ and $\abs{X_E} < 24\sqrt I$. For $r = 2$ one value is real and two are non-real, so $\Disc f < 0$. The Jacobian factors as $12 \cdot 24 \cdot 216 \cdot 2\abs{Y_E}/1728$.
 
 *Positive discriminant.* In each real interval the $X_E$-integral equals $\frac{2}{\sqrt{e_3 - e_1}}K(\sqrt m)$ with $m := \frac{e_2 - e_1}{e_3 - e_1}$, so $V_4^{(0)} = V_4^{(4)}$. Scale $s = \abs{\Disc f}$, $I = s^{1/3}u$, $J = \pm s^{1/2}v$ with $v = \sqrt{4u^3 - 27}$; integrating $s^{-1/4}$ over $s \in (0,1]$ contributes the factor $\frac{1}{72}\cdot\frac{27}{2}\cdot\frac43 = \frac14$. On $\Disc f = 1$ one has $e_3 - e_1 = 36(m(1-m))^{-1/3}$ and $\abs{du}/\abs{v} = \frac13(m(1-m))^{-2/3}\,dm$, so
 \[
@@ -529,12 +530,14 @@ which sums over $U_1/2 \le U \le X^{3/4-\eta}$ to $O(X^{3/4-\beta/2} + X^{3/4-\e
 
 Once $I > 3X^{1/3}$, the term $432IX_E$ widens the range of $b_3$ to length $\asymp MU^{-1/2}$, and a direct count no longer suffices. Instead, the points lie close to the discriminant-zero curve, along which we count by second differences.
 
-**Lemma.** 
+**Lemma (Filaseta--Trifonov).** 
 Let $\Phi \in C^2[a,b]$, $\ell := b - a$, with $0 < \lambda_2 \le \abs{\Phi''} \le C\lambda_2$, and $\kappa \ge 0$. Then
 \begin{multline*}
   \#\{(n,k) \in \Z^2 : n \in [a,b],\ \abs{k - \Phi(n)} \le \kappa\}\\
   \ll_C \ell\lambda_2^{1/3} + \ell\kappa^{1/2}\lambda_2^{-1/6} + \ell\kappa + \kappa^{1/2}\lambda_2^{-1/2} + \kappa + 1.
 \end{multline*}
+
+This is a routine variant of the second-divided-difference lemma of Filaseta and Trifonov \cite{FT96}, with the extra terms recording the width $\kappa$ of the strip; we include the short derivation.
 
 **Proof.** 
 For $\kappa < \frac12$ list the hit abscissae $n_1 < \dots < n_N$ and put $r := \lfloor2\sqrt{\kappa/\lambda_2}\rfloor + 1$. The second divided difference over $n_i, n_{i+r}, n_{i+2r}$ equals $\frac12\Phi''(\xi)$ up to $O(\kappa/r^2)$ and is a rational with denominator $h_1h_2(h_1 + h_2)$; as $2\kappa/r^2 < \frac12\abs{\Phi''}$ its numerator is nonzero, so $n_{i+2r} - n_i > (4/(C\lambda_2))^{1/3}$ and $N \le 2r(\ell(C\lambda_2/4)^{1/3} + 1)$.
@@ -551,7 +554,7 @@ so this curve has no inflection, and $\abs{k - \Phi(b_3)} < 28XM^{-3/2}U^{-1} =:
 
 ### Reduction and the skewed shear
 
-Large $X_E$ means that the quartic form $\widetilde F(x,y) = y^4f(x/y)$ is far from reduced. We reduce it to a form $F$ whose coefficients obey the skewed Gauss profile $\abs{a_i} \le C_0H_0s^{2i-4}$, with $s \ge 3^{1/4}/\sqrt2$, and track the image $(x_1,x_2)$ of the point $(1,0)$. For $G = \sum c_kx^{4-k}y^k$ write $\norm{G}_\infty := \max_k\abs{c_k}$.
+Large $X_E$ means that the quartic form $\widetilde F(x,y) = y^4f(x/y)$ is far from reduced. After reduction, a large skewed size $U_\sk$ of the image point means that this point lies very close to one root of $F$ in the skewed metric; by the identity $\abs{\alpha_i - \alpha_j} = \tilde d_{ij}/(\tilde r_i\tilde r_j)$ below, one root of $f$ is then isolated with a huge root difference. The difference-height inequality (I:line) caps $\max\abs{\alpha_i - \alpha_j}$ by $\abs{\Disc F}^{1+2\varepsilon_1}$, which gives the bound $U_\sk \ll H_0\abs{\Disc F}^{1/4+\varepsilon_1}$ that Theorem~(thm:shear) needs to bound its dyadic range. We reduce it to a form $F$ whose coefficients obey the skewed Gauss profile $\abs{a_i} \le C_0H_0s^{2i-4}$, with $s \ge 3^{1/4}/\sqrt2$, and track the image $(x_1,x_2)$ of the point $(1,0)$. For $G = \sum c_kx^{4-k}y^k$ write $\norm{G}_\infty := \max_k\abs{c_k}$.
 
 **Lemma.** 
 
@@ -567,7 +570,11 @@ Large $X_E$ means that the quartic form $\widetilde F(x,y) = y^4f(x/y)$ is far f
 In particular $U_\sk > 12C_0H_0$ forces $q_0 = q_1 = 0$, and for $s = 1$ and $C_0H_0 = B$, $U_\sk > 8B$ forces $F = F_0$.
 
 **Proof.** 
-Part (a) is the comparison between coefficient height and Mahler measure. For (b), rescale $(x,y) = (sX_1, s^{-1}X_2)$ and solve for the $\tilde q_j$ from whichever end of the coefficient vector is controlled by the larger of $\abs{u_1}, \abs{u_2}$. The constant $12$ rather than $8$ appears because $s \ge 3^{1/4}/\sqrt2 \approx 0.93$ has $s^{-3} < \frac32$, so $U_\sk > 12C_0H_0$ gives $\abs{q_0}, \abs{q_1} < 1$.
+Part (a) is the comparison between coefficient height and Mahler measure. 
+
+For (b), rescale $(x,y) = (sx', s^{-1}y')$. The point $(x_1,x_2)$ becomes $(\xi_1,\xi_2) := (s^{-1}x_1, sx_2)$, with $\max(\abs{\xi_1},\abs{\xi_2}) = U_\sk$; the coefficients $\tilde d_k$ of $(F - F_0)(sx', s^{-1}y')$ satisfy $\abs{\tilde d_k} \le 2C_0H_0$; and the factorization reads $(\xi_2x' - \xi_1y')\sum_j\tilde q_jx'^{3-j}y'^j$ with $\tilde q_j := s^{3-2j}q_j$.
+
+Comparing coefficients gives $\tilde d_0 = \xi_2\tilde q_0$, $\tilde d_k = \xi_2\tilde q_k - \xi_1\tilde q_{k-1}$ and $\tilde d_4 = -\xi_1\tilde q_3$. If $\abs{\xi_2} = U_\sk$, induct upward from $\tilde d_0$; if $\abs{\xi_1} = U_\sk$, induct downward from $\tilde d_4$. Each step adds at most $2C_0H_0/U_\sk$, so $\abs{\tilde q_j} \le 8C_0H_0/U_\sk$, which is the claimed bound on $q_j$. The constant $12$ rather than $8$ appears because $s \ge 3^{1/4}/\sqrt2 \approx 0.93$ has $s^{-3} < \frac32$, so $U_\sk > 12C_0H_0$ gives $\abs{q_0}, \abs{q_1} < 1$.
 
 **Proposition.** 
 Let $C_0 := 38$, $C_2 := 408C_0^2$, and let $f \in \M_1$ be irreducible with $H_0 := \max(\abs I^{1/2}, \abs{J/2}^{1/3})$. There are $\gamma \in \GL_2(\Z)$, a form $F = \sum a_ix^{4-i}y^i$ with $\widetilde F = F \circ \gamma$, and $s \in [3^{1/4}/\sqrt2, (C_0H_0)^{1/4}]$ with $\abs{a_i} \le C_0H_0s^{2i-4}$. With $(x_1,x_2)^T := \gamma(1,0)^T$,
@@ -579,11 +586,11 @@ and $(F,(x_1,x_2))$ determines $\{f, \iota f\}$. Moreover, for every $\varepsilo
 **Proof.** 
 Reduction (I:BS) writes $\widetilde F = g\cdot f_0$ with $f_0 \in L^{(i)}$ and $g \in \GL_2(\R)$, and $\gamma_1g = n(u)\alpha(s)k\lambda$ with $\gamma_1 \in \GL_2(\Z)$, $\lambda^4 = H_0$, where $s$ is the Gauss parameter called $t$ in (I:BS). Put $F := \gamma_1\cdot\widetilde F$; the bound $\sum\abs{c_j(f_0)} < 1.95$ gives $\abs{a_i} \le C_0H_0s^{2i-4}$ with $C_0 = 38$. Since $X_E$ is the Hessian of $\widetilde F$ at $(1,0)$, it is the Hessian of $F$ at $(x_1,x_2)$, and the coefficient bounds give $X_E \le 408(C_0H_0)^2U_\sk^4$.
 
-Factor $F(sX_1, s^{-1}X_2) = c_\sk\prod_j\widetilde L_j$ with unit linear forms, and put $\tilde d_{ij} := \abs{\det(\widetilde L_i, \widetilde L_j)}$ and $\tilde r_j := \abs{\widetilde L_j(s^{-1}x_1, sx_2)}$, ordered increasingly; then $\abs{\alpha_i - \alpha_j} = \tilde d_{ij}/(\tilde r_i\tilde r_j)$. Apply (I:line) with $n = 4$ and $s_0 := \max(4, \lceil1/(2\varepsilon_1)\rceil)$.
+Factor $F(sx', s^{-1}y') = c_\sk\prod_j\widetilde L_j$ with unit linear forms, and put $\tilde d_{ij} := \abs{\det(\widetilde L_i, \widetilde L_j)}$ and $\tilde r_j := \abs{\widetilde L_j(s^{-1}x_1, sx_2)}$, ordered increasingly; then $\abs{\alpha_i - \alpha_j} = \tilde d_{ij}/(\tilde r_i\tilde r_j)$. Apply (I:line) with $n = 4$ and $s = n_* := \max(4, \lceil1/(2\varepsilon_1)\rceil)$.
 
 Its archimedean part equals $\log\max_{i\ne j}\abs{\alpha_i - \alpha_j}$, because the embeddings permute the roots. At a finite place, $\prod_{i \ne j}\abs{\alpha_i - \alpha_j}_v = \abs{\Disc f}_v$ bounds the contribution of $p$ below by $-\frac{e_p}{12}\log p$, where $e_p := v_p(\Disc F)$.
 
-For $e_p \ge 2$ we have $1 + \frac{1}{s_0+1} + \frac{e_p}{12} < (1 + \frac{1}{s_0+1})e_p$, and $(1 + \frac{1}{s_0+1})e_p\log p \le (1+2\varepsilon_1)e_p\log p$. At odd primes with $e_p = 1$ the finite places contribute nothing, since otherwise all root differences would be divisible by a prime above $p$, forcing $p^3 \mid \Disc F$. The prime $2$ with $e_2 = 1$ costs at most $\frac1{12}\log 2$, which is absorbed into the constant. Hence
+For $e_p \ge 2$ we have $1 + \frac{1}{n_*+1} + \frac{e_p}{12} < (1 + \frac{1}{n_*+1})e_p$, and $(1 + \frac{1}{n_*+1})e_p\log p \le (1+2\varepsilon_1)e_p\log p$. At odd primes with $e_p = 1$ the finite places contribute nothing, since otherwise all root differences would be divisible by a prime above $p$, forcing $p^3 \mid \Disc F$. The prime $2$ with $e_2 = 1$ costs at most $\frac1{12}\log 2$, which is absorbed into the constant. Hence
 \[
   \max_{i \ne j}\abs{\alpha_i - \alpha_j} \le C_*(\varepsilon_1)\abs{\Disc F}^{1+2\varepsilon_1}.
 \]
@@ -606,7 +613,7 @@ The case $a_0x_1^4 = 1$ has $\abs{x_1} = 1$ and contributes $O(W/s_0)$. Otherwis
   N_{\mathrm{shell}} \ll_\varepsilon X^{\varepsilon/2}\bigl(M^{1/2}Ws_0^{-3} + M^{9/8}\bigr).
 \end{equation}
 
-This is too weak when $W$ is large, and we improve it by a change of basis adapted to the root closest to $(x_1,x_2)$. Since $\abs{I(F_\sk)} \le 16\norm{F_\sk}_\infty^2$ and $\abs{J(F_\sk)} \le 137\norm{F_\sk}_\infty^3$ for $F_\sk(X_1,X_2) := F(sX_1, s^{-1}X_2)$, we have $\norm{F_\sk}_\infty \ge H_0/5$, so Lemma~(lem:gauss)(a) gives
+This is too weak when $W$ is large, and we improve it by a change of basis adapted to the root closest to $(x_1,x_2)$. Since $\abs{I(F_\sk)} \le 16\norm{F_\sk}_\infty^2$ and $\abs{J(F_\sk)} \le 137\norm{F_\sk}_\infty^3$ for $F_\sk(x',y') := F(sx', s^{-1}y')$, we have $\norm{F_\sk}_\infty \ge H_0/5$, so Lemma~(lem:gauss)(a) gives
 \[
   \tfrac1{20}M^{1/2} \le \abs{c_\sk} \le 4\sqrt{10}\,C_0M^{1/2}.
 \]
@@ -614,15 +621,15 @@ The chain of inequalities in the proof of Proposition~(prop:reduce), with upper 
 \begin{equation}
   \tilde d_{12}\tilde d_{13}\tilde d_{14} \le \frac{80K}{M^{1/2}W^2} =: \tilde D, \qquad \tilde r_1 < \frac{4.5}{U_\sk}.
 \end{equation}
-Put $B_{\mathrm{sh}} := 3726\cdot4\sqrt{10}\,C_0M^{1/2}$, $C_u := 3\cdot10^7$ and $Q_* := \min(W/(C_uM^{1/2}), \tilde D^{-1/2})$. The first constraint keeps the new coordinate $u_1$ below larger than $8B_{\mathrm{sh}}$, so that Lemma~(lem:gauss)(b) still gives uniqueness; the second keeps $\tilde d_{12}\tilde d_{13}\tilde d_{14}\norm{w_1}^2 \le 2$, so that the new leading coefficient shrinks by $Q_*^{-2}$. If $Q_* < 3S_0$, then $W \ll M^{1/2}s_0 + M^{-1/4}\Delta_0^{1/2+\varepsilon_1}s_0$ and (eq:firstcount) gives $N_{\mathrm{shell}} \ll_\varepsilon X^\varepsilon(M^{1/4}\Delta_0^{1/2} + M^{9/8})$.
+Put $B_{\mathrm{sh}} := 3726\cdot4\sqrt{10}\,C_0M^{1/2}$, $C_u := 3\cdot10^7$ and $Q_* := \min(W/(C_uM^{1/2}), \tilde D^{-1/2})$. The first constraint guarantees $\abs{u_1} > 8B_{\mathrm{sh}}$ for the coordinate $u_1$ of (eq:u1), so that Lemma~(lem:gauss)(b) still gives uniqueness; the second keeps $\tilde d_{12}\tilde d_{13}\tilde d_{14}\norm{w_1}^2 \le 2$, so that the new leading coefficient shrinks by $Q_*^{-2}$. If $Q_* < 3S_0$, then $W \ll M^{1/2}s_0 + M^{-1/4}\Delta_0^{1/2+\varepsilon_1}s_0$ and (eq:firstcount) gives $N_{\mathrm{shell}} \ll_\varepsilon X^\varepsilon(M^{1/4}\Delta_0^{1/2} + M^{9/8})$.
 
-Assume now $Q_* \ge 3S_0$. The lattice $\Lambda_\sk := \{(s^{-1}p, sq)^T : (p,q) \in \Z^2\}$ is unimodular and contains $v_\sk := (s^{-1}x_1, sx_2)^T$, with $U_\sk \le \norm{v_\sk} \le \sqrt2U_\sk$. The rectangle
+Assume now $Q_* \ge 3S_0$. The lattice $\Lambda_\sk := \{(s^{-1}m_1, sm_2)^T : (m_1,m_2) \in \Z^2\}$ is unimodular and contains $v_\sk := (s^{-1}x_1, sx_2)^T$, with $U_\sk \le \norm{v_\sk} \le \sqrt2U_\sk$. The rectangle
 \[
   \mathcal{K} := \bigl\{w \in \R^2 : \abs{\langle w, v_\sk\rangle} \le Q_*\norm{v_\sk},\ \abs{\det(w, v_\sk)} \le Q_*^{-1}\norm{v_\sk}\bigr\}
 \]
-has half-length $Q_*$ parallel to $v_\sk$ and half-width $Q_*^{-1}$ perpendicular to it, so its area is $4$. Minkowski's theorem gives a nonzero lattice vector in $\mathcal{K}$; dividing by the gcd, we get a primitive $w_1 = (s^{-1}p, sq)^T$ with
+has half-length $Q_*$ parallel to $v_\sk$ and half-width $Q_*^{-1}$ perpendicular to it, so its area is $4$. Minkowski's theorem gives a nonzero lattice vector in $\mathcal{K}$; dividing by the gcd, we get a primitive $w_1 = (s^{-1}m_1, sm_2)^T$ with
 \[
-  R := \norm{w_1} \le \sqrt2\,Q_*, \qquad 1 \le \abs{u_2} := \abs{px_2 - qx_1} = \abs{\det(w_1, v_\sk)} \le \frac{\sqrt2\,U_\sk}{Q_*};
+  R := \norm{w_1} \le \sqrt2\,Q_*, \qquad 1 \le \abs{u_2} := \abs{m_1x_2 - m_2x_1} = \abs{\det(w_1, v_\sk)} \le \frac{\sqrt2\,U_\sk}{Q_*};
 \]
 here $u_2 \ne 0$ because $\norm{v_\sk} \ge U_\sk > \sqrt2Q_*$. Writing $\tilde A_j := \widetilde L_j(w_1)$, the identity $\tilde A_jv_\sk - \widetilde L_j(v_\sk)w_1 = u_2(\tilde\delta_j, \tilde\gamma_j)^T$ and (eq:pin) give
 \[
@@ -630,21 +637,21 @@ here $u_2 \ne 0$ because $\norm{v_\sk} \ge U_\sk > \sqrt2Q_*$. Writing $\tilde A
 \]
 and $\tilde d_{12}\tilde d_{13}\tilde d_{14} \le \tilde D \le Q_*^{-2}$.
 
-If $R < 3^{1/4}/\sqrt2$, then $q = 0$, $p = \pm1$, $R = s^{-1}$, and since $Q_* \ge 3S_0 \ge 3s$,
+If $R < 3^{1/4}/\sqrt2$, then $m_2 = 0$, $m_1 = \pm1$, $R = s^{-1}$, and since $Q_* \ge 3S_0 \ge 3s$,
 \[
   1 \le \abs{a_0} = \abs{c_\sk}\prod_{j=1}^4\abs{\tilde A_j} \le \frac{23\abs{c_\sk}}{s^2Q_*^2} \ll \frac{M^{1/2}}{s_0^2Q_*^2};
 \]
 repeating the divisor count gives $\ll_\varepsilon X^{\varepsilon/2}(M^{1/2}W/Q_* + W + M^{9/8})$.
 
-If $R \ge 3^{1/4}/\sqrt2$, put $e_2 := w_1^\perp/R$ and $\alpha := \langle v_\sk, w_1\rangle/R^2$. Complete $(p,q)$ to a matrix
+If $R \ge 3^{1/4}/\sqrt2$, put $\hat e := w_1^\perp/R$ and $\varpi := \langle v_\sk, w_1\rangle/R^2$. Complete $(m_1,m_2)$ to a matrix
 \[
-  \tau = \begin{pmatrix} p & r \\ q & s' \end{pmatrix} \in \SL_2(\Z), \qquad w_2 := (s^{-1}r, ss')^T = \theta w_1 + R^{-1}e_2.
+  \tau = \begin{pmatrix} m_1 & n_1 \\ m_2 & n_2 \end{pmatrix} \in \SL_2(\Z), \qquad w_2 := (s^{-1}n_1, sn_2)^T = \vartheta w_1 + R^{-1}\hat e.
 \]
-Changing the second column by a multiple of the first shifts $\theta$ by an integer, so we may take $\abs\theta \le 1$ with the sign condition $(-\theta u_2)\alpha \ge 0$. Then $(u_1,u_2)^T := \tau^{-1}(x_1,x_2)^T$ has $u_1 = \alpha - \theta u_2$, and the sign condition prevents cancellation:
-\[
-  \frac{\sqrt3}{2}\frac{U_\sk}{R} \le \abs\alpha \le \abs{u_1} \le \frac{4U_\sk}{R}.
-\]
-The form $G := F \circ \tau = \sum_k c_ku^{4-k}v^k = c_\sk\prod_j(\tilde A_ju + \tilde B_jv)$ has $\abs{\tilde B_j} \le \abs{\tilde A_j} + R^{-1}$, so $\abs\theta \le 1$ gives $\norm{G}_\infty \le 3726\abs{c_\sk} \le B_{\mathrm{sh}}$, and $(\tilde d_{12}\tilde d_{13}\tilde d_{14})R^2 \le 2$ gives the leading coefficient bound $\abs{c_0} \le 27\abs{c_\sk}R^2Q_*^{-2} \ll M^{1/2}R^2Q_*^{-2}$.
+Changing the second column by a multiple of the first shifts $\vartheta$ by an integer, so we may take $\abs\vartheta \le 1$ with the sign condition $(-\vartheta u_2)\varpi \ge 0$. Then $(u_1,u_2)^T := \tau^{-1}(x_1,x_2)^T$ has $u_1 = \varpi - \vartheta u_2$, and the sign condition prevents cancellation:
+\begin{equation}
+  \frac{\sqrt3}{2}\frac{U_\sk}{R} \le \abs\varpi \le \abs{u_1} \le \frac{4U_\sk}{R}.
+\end{equation}
+The form $G := F \circ \tau = \sum_k c_ku^{4-k}v^k = c_\sk\prod_j(\tilde A_ju + \tilde B_jv)$ has $\abs{\tilde B_j} \le \abs{\tilde A_j} + R^{-1}$, so $\abs\vartheta \le 1$ gives $\norm{G}_\infty \le 3726\abs{c_\sk} \le B_{\mathrm{sh}}$, and $(\tilde d_{12}\tilde d_{13}\tilde d_{14})R^2 \le 2$ gives the leading coefficient bound $\abs{c_0} \le 27\abs{c_\sk}R^2Q_*^{-2} \ll M^{1/2}R^2Q_*^{-2}$.
 
 Since $\abs{u_1} \ge \frac{\sqrt3}{2\sqrt2}\frac{W}{Q_*} > 8B_{\mathrm{sh}}$, Lemma~(lem:gauss)(b) with $s = 1$ shows that $(u_1,u_2)$ determines $G$, and with Proposition~(prop:reduce) at most two polynomials $\{f, \iota f\}$. If $c_0 = 0$ then $u_2 = \pm1$, giving $O(W/R)$ choices; otherwise $u_2 \mid c_0u_1^4 - 1 \ne 0$. Summing $X^{\varepsilon/2}(W/R)(M^{1/2}R^2Q_*^{-2} + 1)$ over dyadic $R \in [0.93, \sqrt2Q_*]$ gives $\ll_\varepsilon X^{\varepsilon/2}(M^{1/2}W/Q_* + W)$.
 
@@ -706,58 +713,11 @@ Take $Q := X^{7/216}$, which balances $X^{3/4}/Q = QZ_1Y_{\max} = X^{155/216}$, 
 The high range costs $O(X^{3/4-1/140})$, and the non-cuspidal range costs $O(X^{85/117}\log X + X^{9/14})$ (Theorem~(thm:tails)).
 The $b_2$-cusp costs $O(X^{3/4-1/140}(\log X)^3)$ (Theorem~(thm:cuspclose)). Since $m(L) - 1$ is at most the main-body excess plus the number of tail monogenizers, Theorem~(thm:hadamard) (which costs $O(X^{37/54})$) and (eq:orbit-mon) complete the proof. All exponents above were checked in exact rational arithmetic.
 
-## Integral points on elliptic curves: proof of Theorem~(thm:D
-)
-
-The link with Section~(sec:weier) is the classical $2$-descent quartic. For $P = (x_*,y_*)$ on $E_{A,B} : y^2 = x^3 + Ax + B$ put
-\begin{equation}
-  f_P(t) := t^4 - 6x_*t^2 + 8y_*t - (4A + 3x_*^2).
-\end{equation}
-Then $b_1 = 0$, $X_E(f_P) = 144x_*$, $Y_E(f_P) = 1728y_*$, $I(f_P) = -48A$, $J(f_P) = -1728B$ and $\Disc f_P = -4096(4A^3 + 27B^2)$. If $f_P(r) = 0$ with $r \in \Z$, then $r \equiv x_* \pmod 2$ and
-\[
-  Q := \Bigl(\frac{r^2 - x_*}{2},\ \frac{r^3 - 3rx_* + 2y_*}{2}\Bigr) \in E_{A,B}(\Z) \qquad\text{satisfies}\qquad 2Q = \pm P.
-\]
-If $f_P$ is a product of two quadratics, its cubic resolvent has a rational root, and by (eq:syzygy) with $u = 12w$ this is a rational root $w$ of $w^3 + Aw + B$. These identities are direct to verify.
-
-**Proof (Proof of Theorem~(thm:D)).** 
-Write $\mathcal{E}_{\mathrm{int}}(X)$ for the set of $(A,B)$ in question.
-
-*Small integral points.* An integral point has $x \ge -2X^{1/6}$. Curves with an integral point with $\abs x \le 2X^{1/6}$ number $O(X^{3/4})$: there are $O(X^{1/6})$ values of $x$, $O(X^{1/3})$ of $A$, and $O(X^{1/4})$ of $y$, which fix $B$. For $U \le x < 2U$ with $2X^{1/6} \le U$, $y$ lies within $O((X^{1/3}U + X^{1/2})U^{-3/2})$ of a fixed value, and given $(x,y)$ the coefficient $A$ lies in an interval of length $2X^{1/2}/x$. The curves with an integral point with $x \in [U, 2U)$ therefore number
-\[
-  \ll U\Bigl(\frac{X^{1/3}}{U^{1/2}} + \frac{X^{1/2}}{U^{3/2}} + 1\Bigr)\Bigl(\frac{X^{1/2}}{U} + 1\Bigr) \ll \frac{X^{5/6}}{U^{1/2}} + X^{1/3}U^{1/2} + \frac{X}{U^{3/2}} + X^{1/2} + U,
-\]
-and summing over dyadic $U \le X^{3/4}$ gives $O(X^{3/4})$.
-
-*Large integral points.* It remains to count $(A,B) \in \mathcal{E}_{\mathrm{int}}(X)$ all of whose integral points have $x > X^{3/4}$. Such a curve has no rational $2$-torsion, since a rational root of $x^3 + Ax + B$ is an integer of absolute value $\le 2X^{1/6}$. It has no integral torsion point either: by the Nagell--Lutz theorem \cite[\S VIII.7]{Sil86} such a point has $y^2 \mid 4A^3 + 27B^2$, so $y^2 \le 31X$ and $x \le 4X^{1/3}$. As $E_{A,B}(\Z)$ is finite by Siegel's theorem \cite[\S IX.3]{Sil86}, choose $P_* = (x_*,y_*) \in E_{A,B}(\Z)$ of least canonical height, with $y_* > 0$; then $\hat h(P_*) > 0$. The quartic $f := f_{P_*}$ is irreducible: an integer root would produce $Q \in E_{A,B}(\Z)$ with $\hat h(Q) = \frac14\hat h(P_*)$, and a quadratic factorization would produce rational $2$-torsion.
-
-This $f$ lies in $\M_1$, determines $(A,B)$, and satisfies
-\[
-\begin{gathered}
-  \abs{\Disc f} \le 126976X =: X', \qquad \abs{I(f)} \le 48X^{1/3},\\
-  H_0(f) \le 10X^{1/6}, \qquad X_E(f) = 144x_* > 144X^{3/4}.
-\end{gathered}
-\]
-We count these $f$ with $X'$ in place of $X$. Those with $U_\sk > 12C_0H_0$ number $O_\varepsilon(X^{5/8+\eta/2+\varepsilon})$ by Theorem~(thm:shear), as $\abs I \le X'^{1/2+2\eta}$. For the others, Proposition~(prop:reduce) gives $U_\sk^4 \ge X_E/(C_2H_0^2) \gg X^{3/4-1/3}$, so $U_\sk \gg X^{5/48} > 2$, and (eq:A1) bounds each of the $O((\log X)^3)$ shells by $O(H_0^4) = O(X^{2/3})$. Hence these curves number $o(X^{3/4})$, which proves the upper bound.
-
-*Lower bound.* Let $\mathcal{T}$ be the set of triples $(x,y,A)$ with $1 \le x \le \frac14X^{1/6}$, $0 \le y \le \frac14X^{1/4}$ and $\abs A \le X^{1/3}$, so $\#\mathcal{T} \asymp X^{3/4}$ and $B := y^2 - x^3 - Ax$ has $\abs B < X^{1/2}$. For each pair $(A,B)$ let $n(A,B)$ be the number of triples in $\mathcal{T}$ above it.
-
-Two distinct triples above the same pair have $x_1 \ne x_2$ (if $x_1 = x_2$ then $y_1 = y_2$), and with $d := x_2 - x_1$ they satisfy
-\[
-  Ad = y_2^2 - y_1^2 - (x_2^3 - x_1^3), \qquad\text{so}\qquad d \mid y_2^2 - y_1^2.
-\]
-If $y_2 = y_1$, then $A = -(x_1^2 + x_1x_2 + x_2^2)$ is fixed by $(x_1,x_2)$, giving $O(X^{7/12})$ collisions. If $y_2 \ne y_1$, then $y_2^2 - y_1^2 \ne 0$; there are $O(X^{1/2})$ pairs $(y_1,y_2)$, each with $\ll_\varepsilon X^\varepsilon$ divisors $d$, and $O(X^{1/6})$ choices of $x_1$, after which $x_2$ and $A$ are fixed. Hence
-\[
-  \sum_{(A,B)}n(A,B)^2 \ll \#\mathcal{T} + X^{7/12} + X^{2/3+\varepsilon} \ll X^{3/4}.
-\]
-By Cauchy--Schwarz the pairs $(A,B)$ with $n(A,B) \ge 1$ number at least $(\#\mathcal{T})^2/\sum n^2 \gg X^{3/4}$, and the singular pairs among them number $O(X^{1/6})$.
-
 ## Verification and Acknowledgments
 
-The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. The polynomial identities (eq:syzygy), (eq:weier) and those around (eq:descent), the local counts, the closed-form volumes, and the exponent comparisons were also checked by computer algebra and exact rational arithmetic; these checks are not load-bearing.
+The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. The polynomial identities (eq:syzygy) and (eq:weier), the local counts, the closed-form volumes, and the exponent comparisons were also checked by computer algebra and exact rational arithmetic; these checks are not load-bearing.
 
 ## References
-
-- **[Alp14]** L.~Alp\"oge, *The average number of integral points on elliptic curves is bounded*, [arXiv:1412.1047](https://arxiv.org/abs/1412.1047), 2014.
 
 - **[Alp26]** L.~Alp\"oge, Anonymous, and Claude, *Formal proofs of $41$ statements in arithmetic geometry and number theory*, statements announced 7 December 2026, proofs released 12 December 2026, <https://alpo.ge/>; verification report and mirror by A.~V.~Sutherland at <https://math.mit.edu/~drew/alpoge-anon-claude/>.
 
@@ -779,9 +739,15 @@ The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the 
 
 - **[Ded1878]** R.~Dedekind, *\"Uber den Zusammenhang zwischen der Theorie der Ideale und der Theorie der h\"oheren Congruenzen*, Abh. K\"on. Ges. Wiss. G\"ottingen **23** (1878), 3--38.
 
+- **[FT96]** M.~Filaseta and O.~Trifonov, *The distribution of fractional parts with applications to gap results in number theory*, Proc. London Math. Soc. (3) **73** (1996), no.~2, 241--278; [doi:10.1112/plms/s3-73.2.241](https://doi.org/10.1112/plms/s3-73.2.241).
+
 - **[Le26]** L.~V.~H.~Le, *Monogenic cubic fields ordered by discriminant: density zero and the $c^{\pm*X^{5/6}$ law}, Hexagon preprint [2612.06259](https://hexagonmath.org/2612.06259), 2026; <https://doi.org/10.5281/zenodo.25540910>.
 
-- **[Sil86]** J.~H.~Silverman, *The Arithmetic of Elliptic Curves*, Graduate Texts in Mathematics **106**, Springer, New York, 1986.
+- **[LeEll]** L.~V.~H.~Le, *Elliptic curves of bounded height with an integral point: a three-term asymptotic with period constants*, Hexagon preprint [2612.06832](https://hexagonmath.org/2612.06832), 2026; <https://doi.org/10.5281/zenodo.25552531>.
+
+- **[LeThue]** L.~V.~H.~Le, *Exact asymptotics and the $100\%$ conjecture for Thue equations over $\Q$ and imaginary quadratic fields*, Hexagon preprint [2612.04126](https://hexagonmath.org/2612.04126), 2026; <https://doi.org/10.5281/zenodo.25033790>.
+
+- **[LeTwoTors]** L.~V.~H.~Le, *The mean number of $2$-torsion elements in the class groups of monogenic cubic fields ordered by discriminant*, Hexagon preprint [2612.06835](https://hexagonmath.org/2612.06835), 2026; <https://doi.org/10.5281/zenodo.25555542>.
 
 - **[Swa26]** A.~A.~Swaminathan, *Counting integral binary forms by invariants and by discriminant*, Hexagon preprint [2612.05546v1](https://hexagonmath.org/2612.05546v1), 21 December 2026.
 
