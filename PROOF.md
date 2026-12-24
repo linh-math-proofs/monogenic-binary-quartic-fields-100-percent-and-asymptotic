@@ -3,12 +3,13 @@
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
 - **Repository:** <https://github.com/linh-math-proofs/monogenic-binary-quartic-fields-100-percent-and-asymptotic>
 - **Source problem:** arXiv:2107.05514
+- **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25541027>
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
 ## Abstract
 
-Alp\"oge, Bhargava and Shnidman conjecture that $100\%$ of quartic fields ordered by discriminant are not binary, and in particular not monogenic. We prove this for each real signature $r$ with explicit asymptotics: binary quartic fields with $\abs{\Disc L} \le X$ number $c_{\bin,4}^{(r)}X^{5/6} + O_\varepsilon(X^{14/17+\varepsilon})$, and monogenic quartic fields number $c_{\mon,4}^{(r)}X^{3/4} + O(X^{3/4-\delta_r})$ with $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} = \Gamma(1/4)^4/(12\pi^3)$, $c_{\mon,4}^{(2)} = 2\sqrt{2}\,c_{\mon,4}^{(0)}$, and every $\delta_0 < 1/28$, $\delta_2 = \delta_4 < 1/140$; this confirms the exponent conjectured by Bhargava, Shankar and Wang. Every monogenizer becomes an integral point on the curve $Y_E^2 = X_E^3 - 432IX_E - 1728J$, so a uniform integral-point bound makes all $(I,J)$-fibres bounded. The same model shows that at most $O(X^{3/4})$ curves $y^2 = x^3 + Ax + B$ with $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$ have an integral point, which is sharp.
+Alp\"oge, Bhargava and Shnidman conjecture that $100\%$ of quartic fields ordered by discriminant are not binary, and in particular not monogenic. Assuming four results from the 2026 release of Alp\"oge, Anonymous and Claude---rational $abc$, discriminant multiplicity, a uniform bound on integral points of Weierstrass curves, and the difference-height inequality underlying the sharp Mordell bounds---together with the unconditional cusp count of Chan and Koymans, we prove this for each real signature $r$ with explicit asymptotics: binary quartic fields with $\abs{\Disc L} \le X$ number $c_{\bin,4}^{(r)}X^{5/6} + O_\varepsilon(X^{14/17+\varepsilon})$, and monogenic quartic fields number $c_{\mon,4}^{(r)}X^{3/4} + O(X^{3/4-\delta_r})$ with $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} = \Gamma(1/4)^4/(12\pi^3)$, $c_{\mon,4}^{(2)} = 2\sqrt{2}\,c_{\mon,4}^{(0)}$, and every $\delta_0 < 1/28$, $\delta_2 = \delta_4 < 1/140$; this confirms the exponent conjectured by Bhargava, Shankar and Wang. Every monogenizer becomes an integral point on the curve $Y_E^2 = X_E^3 - 432IX_E - 1728J$, so a uniform integral-point bound makes all $(I,J)$-fibres bounded. The same model shows (assuming the difference-height inequality) that at most $O(X^{3/4})$ curves $y^2 = x^3 + Ax + B$ with $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$ have an integral point, which is sharp; only the lower bound $\gg X^{3/4}$ is unconditional.
 
 ## Introduction
 
@@ -23,7 +24,7 @@ We prove both statements in degree $4$, with power-saving asymptotics. For $r \i
 so that $V_+ = \frac{2\sqrt{\pi}\,\Gamma(1/6)}{15\sqrt{3}\cdot 2^{2/3}\,\Gamma(2/3)}$ and $V_- = \sqrt{3}\,V_+$.
 
 \begin{mainthm}
-Put $c_{\bin,4}^{(4)} := \frac{3V_+}{4\zeta(3)} \approx 0.2205$, $c_{\bin,4}^{(0)} := \frac{3V_+}{2\zeta(3)} \approx 0.4409$ and $c_{\bin,4}^{(2)} := \frac{3V_-}{2\zeta(3)} \approx 0.7637$. For $r \in \{0,2,4\}$ and every $\varepsilon > 0$,
+Assume (I:abc), (I:CK) and (I:mult). Put $c_{\bin,4}^{(4)} := \frac{3V_+}{4\zeta(3)} \approx 0.2205$, $c_{\bin,4}^{(0)} := \frac{3V_+}{2\zeta(3)} \approx 0.4409$ and $c_{\bin,4}^{(2)} := \frac{3V_-}{2\zeta(3)} \approx 0.7637$. For $r \in \{0,2,4\}$ and every $\varepsilon > 0$,
 \begin{equation}
   N_{\bin,4}^{(r)}(X) = c_{\bin,4}^{(r)}\,X^{5/6} + O_\varepsilon\bigl(X^{14/17+\varepsilon}\bigr) \qquad (\tfrac{14}{17} = \tfrac56 - \tfrac{1}{102}).
 \end{equation}
@@ -31,7 +32,7 @@ Consequently $N_{\bin,4}^{(r)}(X)/N_4^{(r)}(X) \asymp X^{-1/6}$, so $0\%$ of qua
 \end{mainthm}
 
 \begin{mainthm}
-Put $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} := \frac{\Gamma(1/4)^4}{12\pi^3} \approx 0.4644$ and $c_{\mon,4}^{(2)} := \frac{\sqrt{2}\,\Gamma(1/4)^4}{6\pi^3} \approx 1.3135$. For $X \ge 2$,
+Assume (I:abc), (I:CK) and (I:Sint), and for $r \in \{2,4\}$ assume also (I:line). Put $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} := \frac{\Gamma(1/4)^4}{12\pi^3} \approx 0.4644$ and $c_{\mon,4}^{(2)} := \frac{\sqrt{2}\,\Gamma(1/4)^4}{6\pi^3} \approx 1.3135$. For $X \ge 2$,
 \begin{equation}
 \begin{aligned}
   N_{\mon,4}^{(0)}(X) &= c_{\mon,4}^{(0)}X^{3/4} + O\bigl(X^{5/7}\log X\bigr),\\
@@ -41,18 +42,20 @@ Put $c_{\mon,4}^{(0)} = c_{\mon,4}^{(4)} := \frac{\Gamma(1/4)^4}{12\pi^3} \appro
 \end{mainthm}
 
 \begin{mainthm}
-Monogenic quartic fields with $\abs{\Disc L} \le X$ and $\abs{\Aut(L/\Q)} > 1$ \textup{(}equivalently, Galois group $D_4$, $C_4$ or $V_4$\textup{)} number $O(X^{1/2}\log X)$.
+Assume (I:Sint). Monogenic quartic fields with $\abs{\Disc L} \le X$ and $\abs{\Aut(L/\Q)} > 1$ \textup{(}equivalently, Galois group $D_4$, $C_4$ or $V_4$\textup{)} number $O(X^{1/2}\log X)$.
 \end{mainthm}
 
 Theorem~(thm:B) gives a power-saving count, by discriminant, of monogenic quartic fields with closed-form constants; note $5/7 = 3/4 - 1/28$. Since $N_{4,S_4}^{(r)}(X) \sim c_{S_4}^{(r)}X$ \cite{Bha05}, monogenic quartic fields are a proportion $\sim (c_{\mon,4}^{(r)}/c_{S_4}^{(r)})X^{-1/4}$ of $S_4$-quartic fields. The ratio $c_{\mon,4}^{(2)}/c_{\mon,4}^{(0)} = 2\sqrt{2}$ is the ratio of the two integrals of $K(\sqrt m)$ in Theorem~(thm:volumes).
 
-The proof of Theorem~(thm:B) produces, for every monic quartic, an integral point on an integral short Weierstrass curve. Read backwards, an integral point on $y^2 = x^3 + Ax + B$ produces a monic quartic, and the cusp estimates for Theorem~(thm:B) apply. This settles, with an optimal rate, the expectation recorded by Silverman in 1986 \cite[p.~269]{Sil86} and recalled by Alp\"oge \cite{Alp14} that $100\%$ of elliptic curves have no integral point.
+The proof of Theorem~(thm:B) produces, for every monic quartic, an integral point on an integral short Weierstrass curve. Read backwards, an integral point on $y^2 = x^3 + Ax + B$ produces a monic quartic, and the cusp estimates for Theorem~(thm:B) apply. This settles, with an optimal rate (conditionally on (I:line) for the upper bound), the expectation recorded by Silverman in 1986 \cite[p.~269]{Sil86} and recalled by Alp\"oge \cite{Alp14} that $100\%$ of elliptic curves have no integral point.
 
 \begin{mainthm}
-For $X \ge 2$, the number of $(A,B) \in \Z^2$ with $4A^3 + 27B^2 \ne 0$, $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$, such that $y^2 = x^3 + Ax + B$ has a solution $(x,y) \in \Z^2$, is $\asymp X^{3/4}$. Since there are $4X^{5/6} + O(X^{1/2})$ such curves, the proportion with an integral point is $O(X^{-1/12})$.
+Assume (I:line). For $X \ge 2$, the number of $(A,B) \in \Z^2$ with $4A^3 + 27B^2 \ne 0$, $\abs{A} \le X^{1/3}$, $\abs{B} \le X^{1/2}$, such that $y^2 = x^3 + Ax + B$ has a solution $(x,y) \in \Z^2$, is $\asymp X^{3/4}$ \textup{(}only the lower bound $\gg X^{3/4}$ is unconditional\textup{)}. Since there are $4X^{5/6} + O(X^{1/2})$ such curves, the proportion with an integral point is $O(X^{-1/12})$.
 \end{mainthm}
 
-### Relation to contemporaneous work
+### Relation to earlier and contemporaneous work
+
+This note builds directly on our companion paper on monogenic cubic fields \cite{Le26} (Hexagon 2612.06259, Zenodo doi:10.5281/zenodo.25540910). Specifically, the Hall-type inequality Theorem~(thm:hall), the cusp and total invariant counts Corollary~(cor:cusp), the cubic generator-multiplicity bound Theorem~(thm:cubicmult), and the cubic resolvent slicing bound Lemma~(lem:slicing) (together with their proofs) are reused or adapted from \cite{Le26}.
 
 While this note was being prepared, Swaminathan \cite{Swa26} posted a general treatment of binary $n$-ic forms ordered by invariants and by discriminant. His Corollary~1.6 counts binary fields of degree $n \ge 4$ as $cX^{1/2+1/(n-1)} + O(X^{1/2+1/(n-1)-\delta})$ for some $\delta > 0$, and his Theorem~1.8 counts monogenic fields of degree $n \ge 3$ as $cX^{1/2+1/n} + O(X^{1/2+1/n-\delta})$; for $n = 4$ these are the exponents $5/6$ and $3/4$ of Theorems~(thm:A) and~(thm:B). His tail estimate rests on a counting version of a truncated height inequality on configurations of roots, and the monogenic count uses binary forms of degree $5$. Our argument is independent and specific to degree $4$: it uses no counting version of a truncated height inequality and no forms of degree $5$, working instead with the Weierstrass model (eq:weier) of Section~(sec:weier) together with the 2026 inputs (I:abc)--(I:line). It gives explicit savings ($1/102$, $1/28$, $1/140$) and closed-form constants. Theorem~(thm:D) on elliptic curves is not in \cite{Swa26}.
 
@@ -97,7 +100,7 @@ The $b_2$-cusp, where $I, J$ stay small but $X_E \to \infty$, is the real diffic
 
 ## Imported results
 
-We write $\tower(0,x) := x$, $\tower(h+1,x) := 2^{\tower(h,x)}$, and $\ack$ for the Ackermann function. Items (I:abc) and (I:mult)--(I:line) are from the 2026 release of Alp\"oge, Anonymous and Claude \cite{Alp26}, and (I:CK) is the unconditional theorem of Chan and Koymans \cite{CK26}; we treat all five as established.
+We write $\tower(0,x) := x$, $\tower(h+1,x) := 2^{\tower(h,x)}$, and $\ack$ for the Ackermann function. Items (I:abc) and (I:mult)--(I:line) are from the 2026 release of Alp\"oge, Anonymous and Claude \cite{Alp26} (in particular, (I:line) belongs to the effective Mordell-type / sharp height-bound theorems announced and formally proved there, with Ackermann-size constants), and (I:CK) is the unconditional theorem of Chan and Koymans \cite{CK26}; we treat all five as established, and state explicitly in Theorems~(thm:A)--(thm:D) which of them each statement assumes.
 
 -  *Rational abc.* For $n \in \mathbb{N}$ and coprime $a,b \ge 1$ with $a + b = c$, we have \mbox{$c \le \tower(3, 12n+90)\,\rad(abc)^{1+1/(n+1)}$}.
 
@@ -146,7 +149,7 @@ If $F$ is irreducible, $R_F$ has $\Z$-basis $1$, $a\theta$, $a\theta^2 + b\theta
 The first input from $abc$ is a Hall-type inequality valid without coprimality.
 
 **Theorem.** 
-For $\varepsilon > 0$ there is $C_\varepsilon$ such that $\abs{x} \le C_\varepsilon\abs{x^3 - y^2}^{2+\varepsilon}$ for all $(x,y) \in \Z^2$ with $x^3 \ne y^2$.
+\textup{(}\cite{Le26}\textup{)} For $\varepsilon > 0$ there is $C_\varepsilon$ such that $\abs{x} \le C_\varepsilon\abs{x^3 - y^2}^{2+\varepsilon}$ for all $(x,y) \in \Z^2$ with $x^3 \ne y^2$.
 
 **Proof.** 
 Let $n := \lceil 4 + 12/\varepsilon\rceil$, $\delta := 1/(n+1)$, $K_n := \tower(3, 12n+90)$, and $D := \abs{x^3 - y^2}$. The claim is trivial unless $x \ge 1$, $y' := \abs{y} \ge 1$ and $D < x^3$, in which case $y' < \sqrt{2}\,x^{3/2}$.
@@ -154,7 +157,7 @@ Let $n := \lceil 4 + 12/\varepsilon\rceil$, $\delta := 1/(n+1)$, $K_n := \tower(
 With $g := \gcd(x^3, y'^2)$, apply (I:abc) to the coprime relation among $A := x^3/g$, $B := y'^2/g$, $C := D/g$: this gives $x^3 \le K_n(g\rad(ABC))^{1+\delta}$. At each prime, $v_p(g\rad(ABC)) \le v_p(xy'D)$ (if $p \mid g$ then $p \mid x$, $p \mid y'$ and $v_p(g) \le v_p(D)$), so $g\rad(ABC) \le xy'D < \sqrt{2}\,x^{5/2}D$. Hence $x^{(1-5\delta)/2} < 2K_nD^{1+\delta}$, and since $2(1+\delta)/(1-5\delta) \le 2 + \varepsilon$ we obtain the claim with $C_\varepsilon := (2K_n)^{2(n+1)/(n-4)}$.
 
 **Corollary.** 
-For $\varepsilon > 0$ and $T \ge 1$, the pairs $(I,J) \in \Z^2$ with $0 < \abs{4I^3 - J^2} \le 27T$ and $I \ge \frac14T^{2/3}$ number $\ll_\varepsilon T^{2/3+\varepsilon}$, and all pairs with $0 < \abs{4I^3 - J^2} \le 27T$ number $O(T^{5/6})$.
+\textup{(}\cite{Le26}\textup{)} For $\varepsilon > 0$ and $T \ge 1$, the pairs $(I,J) \in \Z^2$ with $0 < \abs{4I^3 - J^2} \le 27T$ and $I \ge \frac14T^{2/3}$ number $\ll_\varepsilon T^{2/3+\varepsilon}$, and all pairs with $0 < \abs{4I^3 - J^2} \le 27T$ number $O(T^{5/6})$.
 
 **Proof.** 
 Put $(c_4,c_6) := (4I,4J)$, so $0 < \abs{c_4^3 - c_6^2} \le 432T$ and $c_4 \ge T^{2/3}$. Theorem~(thm:hall) caps $c_4 \le C_\varepsilon(432T)^{2+\varepsilon}$, and (I:CK) on the $O(\log 2T)$ dyadic shells in $[T^{2/3}, C_\varepsilon(432T)^{2+\varepsilon}]$ gives the first bound. For the second, $I \ge -(27T/4)^{1/3}$; slicing in $J$ gives $O(T^{5/6})$ pairs with $\abs{I} \le (27T)^{1/3}$ and $\sum_{I < T^{2/3}/4}(54TI^{-3/2} + 2) = O(T^{5/6})$ beyond.
@@ -189,7 +192,7 @@ Since $3u^2 + 4k$ is a nonzero integer, $k^2 \le 27X$. For $\abs{k} \le 3X^{1/3}
 The multiplicity $m_{\mathrm{cub}}$ is almost always $1$. For a cubic order $R$ put $\pi(x) := x - \frac13\Tr x$ and $T_2(x) := \norm{\pi(x)}^2$ for the trace form on $R \otimes \R$; then $\pi(R)$ is a lattice of covolume $\sqrt{\abs{\Disc R}/3}$. For $\theta$ with minimal polynomial $t^3 + b_1t^2 + b_2t + b_3$, the invariant $H(\theta) := b_1^2 - 3b_2$ satisfies $\abs{H(\theta)} \le \frac32T_2(\theta)$, with $H = \frac32T_2 - 6\beta^2$ and $2\beta^3 \le \abs{\Disc R}^{1/2}$ when $\Disc R < 0$ and the complex roots are $\alpha \pm i\beta$.
 
 **Theorem.** 
-For $\varepsilon > 0$, $\sum_{[R]} \max(m_{\mathrm{cub}}(R) - 1, 0) = O_\varepsilon(X^{2/3+\varepsilon})$, the sum over cubic orders $R$ with $0 < \abs{\Disc R} \le X$.
+\textup{(Adapted from \cite{Le26}.)} For $\varepsilon > 0$, $\sum_{[R]} \max(m_{\mathrm{cub}}(R) - 1, 0) = O_\varepsilon(X^{2/3+\varepsilon})$, the sum over cubic orders $R$ with $0 < \abs{\Disc R} \le X$.
 
 **Proof.** 
 Fix a dyadic range $D_0 \le \abs{\Disc R} < 2D_0$ and call a class $\{\pm\bar\omega\}$ *long* if $T_2(\omega) \ge 4D_0^{2/3}$ and *short* otherwise. A long class, translated so that $b_1 \in \{0,1,2\}$, has $H > D_0^{2/3} > \frac14(2D_0)^{2/3}$ by the bound on $\beta$, so long classes inject (at most $9$-to-$1$) into the cusp of Corollary~(cor:cusp) and number $\ll_\varepsilon D_0^{2/3+\varepsilon}$.
@@ -250,7 +253,7 @@ The translation statement follows from (eq:syzygy) and $J \equiv c \pmod 3$. Hav
 On $E_U$, let $u(t) = t^2 + u_1t + u_0$ be a monic lift of $\bar U(t,1)$, with constant term $u_0$. Reducing $F(t,1)$ modulo $p^2$ leaves $F_0(t) = u(t)(au(t) + p(\ell_1t + \ell_0))$, whose resolvent has the integer root $2au_0 + p\ell_0$ (pairing the roots of $u$ with those of the second factor). It therefore factors as $(t - 2au_0 - p\ell_0)q(t)$ with $p \mid q(2au_0)$, and then $g_{F_0}(2au_0) \in p^2\Z$ and $g_{F_0}'(2au_0) \in p\Z$.
 
 **Lemma.** 
-Let $\sigma = \pm1$ and $\varphi(H) := \frac{1}{27}\meas\{G : 0 < \sigma(4H^3 - G^2) \le 27X\}$, with maximum $\Phi := \sup\varphi = \frac{2}{3\sqrt3}X^{1/2}$. For squarefree $q$ and an interval $\mathcal{J}$, the number of monic cubics $g$ with $t^2$-coefficient in $\{0,1,2\}$, $H(g) \in \mathcal{J}$, $0 < \sigma\Disc g \le X$ and $q \mid d_{\mathrm{cub}}(g)$ is at most
+\textup{(}\cite{Le26}\textup{)} Let $\sigma = \pm1$ and $\varphi(H) := \frac{1}{27}\meas\{G : 0 < \sigma(4H^3 - G^2) \le 27X\}$, with maximum $\Phi := \sup\varphi = \frac{2}{3\sqrt3}X^{1/2}$. For squarefree $q$ and an interval $\mathcal{J}$, the number of monic cubics $g$ with $t^2$-coefficient in $\{0,1,2\}$, $H(g) \in \mathcal{J}$, $0 < \sigma\Disc g \le X$ and $q \mid d_{\mathrm{cub}}(g)$ is at most
 \[
   \frac{1}{q^2}\int_{\mathcal{J}}\varphi + 2\abs{\mathcal{J}} + 6q + \frac{3\Phi}{q}.
 \]
@@ -775,6 +778,8 @@ The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the 
 - **[Coh93]** H.~Cohen, *A Course in Computational Algebraic Number Theory*, Graduate Texts in Mathematics **138**, Springer, Berlin, 1993.
 
 - **[Ded1878]** R.~Dedekind, *\"Uber den Zusammenhang zwischen der Theorie der Ideale und der Theorie der h\"oheren Congruenzen*, Abh. K\"on. Ges. Wiss. G\"ottingen **23** (1878), 3--38.
+
+- **[Le26]** L.~V.~H.~Le, *Monogenic cubic fields ordered by discriminant: density zero and the $c^{\pm*X^{5/6}$ law}, Hexagon preprint [2612.06259](https://hexagonmath.org/2612.06259), 2026; <https://doi.org/10.5281/zenodo.25540910>.
 
 - **[Sil86]** J.~H.~Silverman, *The Arithmetic of Elliptic Curves*, Graduate Texts in Mathematics **106**, Springer, New York, 1986.
 

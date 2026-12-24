@@ -7,11 +7,12 @@
 
 ## Quick Idea (Overview)
 
-[![Research Overview](OVERVIEW.png)](OVERVIEW.pdf)
+[![Research Overview (page 1)](OVERVIEW-1.png)](OVERVIEW.pdf)
+[![Research Overview (page 2)](OVERVIEW-2.png)](OVERVIEW.pdf)
 
 **Download:** [Overview PDF](https://github.com/linh-math-proofs/monogenic-binary-quartic-fields-100-percent-and-asymptotic/raw/main/OVERVIEW.pdf) · [Research Note PDF](https://github.com/linh-math-proofs/monogenic-binary-quartic-fields-100-percent-and-asymptotic/raw/main/RESEARCH_NOTE.pdf) · [Preview PDFs on Zenodo](https://doi.org/10.5281/zenodo.25541027)
 
-Alpöge, Bhargava and Shnidman conjecture that 100% of quartic fields ordered by discriminant are not binary, and in particular not monogenic. We prove this for each real signature r with explicit asymptotics: binary quartic fields with |Disc L| ≤ X number c_bin,4^(r) X^{5/6} + O_ε(X^{14/17+ε}), and monogenic quartic fields number c_mon,4^(r) X^{3/4} + O(X^{3/4−δ_r}) with c_mon,4^(0) = c_mon,4^(4) = Γ(1/4)^4/(12π^3), c_mon,4^(2) = 2√2 c_mon,4^(0), and every δ_0 < 1/28, δ_2 = δ_4 < 1/140; this confirms the exponent conjectured by Bhargava, Shankar and Wang. Every monogenizer becomes an integral point on the curve Y_E^2 = X_E^3 − 432 I X_E − 1728 J, so a uniform integral-point bound makes all (I, J)-fibres bounded. The same model shows that at most O(X^{3/4}) curves y^2 = x^3 + Ax + B with |A| ≤ X^{1/3}, |B| ≤ X^{1/2} have an integral point, which is sharp.
+Alpöge, Bhargava and Shnidman conjecture that 100% of quartic fields ordered by discriminant are not binary, and in particular not monogenic. Assuming four results from the 2026 release of Alpöge, Anonymous and Claude—rational abc, discriminant multiplicity, a uniform bound on integral points of Weierstrass curves, and the difference-height inequality underlying the sharp Mordell bounds—together with the unconditional cusp count of Chan and Koymans, we prove this for each real signature r with explicit asymptotics: binary quartic fields with |Disc L| ≤ X number c_bin,4^(r) X^{5/6} + O_ε(X^{14/17+ε}), and monogenic quartic fields number c_mon,4^(r) X^{3/4} + O(X^{3/4−δ_r}) with c_mon,4^(0) = c_mon,4^(4) = Γ(1/4)^4/(12π^3), c_mon,4^(2) = 2√2 c_mon,4^(0), and every δ_0 < 1/28, δ_2 = δ_4 < 1/140; this confirms the exponent conjectured by Bhargava, Shankar and Wang. Every monogenizer becomes an integral point on the curve Y_E^2 = X_E^3 − 432 I X_E − 1728 J, so a uniform integral-point bound makes all (I, J)-fibres bounded. The same model shows (assuming the difference-height inequality) that at most O(X^{3/4}) curves y^2 = x^3 + Ax + B with |A| ≤ X^{1/3}, |B| ≤ X^{1/2} have an integral point, which is sharp; only the lower bound ≫ X^{3/4} is unconditional.
 
 ## Repository layout
 
